@@ -1,7 +1,12 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+ transpilePackages: ['react-native'],
+ images: {
+    domains: ['parsefiles.back4app.com'],
+  },
+ 
 };
+
 
 export default nextConfig;
